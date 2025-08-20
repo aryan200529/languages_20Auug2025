@@ -1,0 +1,114 @@
+body {
+  background-color: #b3dced;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #223a44;
+  letter-spacing: 1px;
+}
+
+form {
+  background: #e8f6fc;
+  border-radius: 12px;
+  max-width: 450px;
+  margin: 50px auto;
+  box-shadow: 0 4px 18px rgba(34,58,68,0.12);
+  padding: 30px 40px;
+  border: 2px solid #8dbfcc;
+}
+
+label {
+  display: block;
+  font-size: 1.2em;
+  margin: 18px 0 8px 0;
+  font-weight: 500;
+  color: #223a44;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1em;
+  border: 1.5px solid #8dbfcc;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  box-sizing: border-box;
+  background-color: #fff;
+  transition: border 0.2s;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border: 1.5px solid #317eb6;
+  box-shadow: 0 0 4px rgba(49,126,182,0.4);
+}
+
+.checkbox-group {
+  display: flex;
+  gap: 22px;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.2);
+  accent-color: #223a44;
+  cursor: pointer;
+}
+
+.checkbox-label {
+  font-size: 1.05em;
+  color: #385264;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+input[type="submit"], button {
+  display: block;
+  margin: 20px auto 0 auto;
+  padding: 12px 36px;
+  font-size: 1.15em;
+  background-color: #223a44;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+h2 {
+  text-align: center;
+  color: #223a44;
+  margin-top: 25px;
+  font-size: 1.3em;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  form {
+    max-width: 95vw;
+    padding: 18px 20px;
+  }
+  h1 {
+    font-size: 2em;
+  }
+  .checkbox-group {
+    gap: 12px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
